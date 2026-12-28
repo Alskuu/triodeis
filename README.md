@@ -2,11 +2,11 @@
 
 Un jeu de dés rapide, de 2 à 5 joueurs, contre des robots. Le dépôt contient aussi le calcul de la meilleure stratégie à 3 joueurs.
 
+**Jouer en ligne : https://alskuu.github.io/triodeis/**
+
 ## Jouer
 
-Ouvrir `index.html` dans un navigateur. Il n'y a rien à installer et le jeu marche hors ligne.
-
-Pour y jouer depuis n'importe quel appareil : sur GitHub, *Settings > Pages > Deploy from a branch*, puis choisir la branche `main` et le dossier `/ (root)`.
+Le jeu se joue en ligne avec le lien ci-dessus. Il marche aussi hors ligne : ouvrir `index.html` dans un navigateur, il n'y a rien à installer.
 
 ### Règles
 
@@ -79,6 +79,6 @@ Résultats à 3 joueurs contre deux adversaires identiques (2 points par manche 
 
 ## Crédits et licence
 
-Le principe du jeu est inspiré de *Caramba*, de Haim Shafir, édité par AMIGO. Triodeis est un projet amateur gratuit, sans lien avec l'auteur ni l'éditeur. Les textes, les dessins et le code sont originaux.
+Le principe du jeu est inspiré de *Caramba*, de Haim Shafir, édité par AMIGO. Triodeis est un projet amateur gratuit, sans lien avec l'auteur ni l'éditeur. Les textes, les dessins et le code sont originaux, sauf les polices : Dela Gothic One et Familjen Grotesk (licence OFL 1.1, voir `POLICES.txt`).
 
 Code sous licence MIT, voir `LICENSE`.
